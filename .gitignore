@@ -1,0 +1,21 @@
+# Secrets — the whole point
+.env
+*.pem
+credentials*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Airflow runtime
+logs/
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
