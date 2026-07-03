@@ -47,8 +47,8 @@ The engineering bottleneck: turning a continuous stream of unstructured journali
 └─────────────────┘     └──────────────────────┘     │      {company}/              │
                                                       └─────────────────────────────┘
 
-![Architecture](docs/img/architecture.png)
 ````
+![Architecture](docs/img/architecture.png)
 
 **Data flow:** Airflow pulls and relevance-filters articles for a 98-company watchlist into a date-partitioned raw zone; every S3 PUT fires a Lambda that routes the article into a per-company collection; the dashboard assembles a grounded prompt from a company's articles and has LLaMA 3.3 70B emit E/S/G scores mapped to **GRI, SASB, TCFD, and UN SDG** frameworks, with per-claim article citations.
 
